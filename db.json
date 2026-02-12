@@ -1,0 +1,10 @@
+{
+  "expenses": [
+    {
+      "id": "1",
+      "description": "TEST v1",
+      "amount": 12,
+      "category": "What to put?"
+    }
+  ]
+}
